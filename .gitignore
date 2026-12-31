@@ -1,0 +1,21 @@
+# Raw & large original workspace binaries (preserved locally, excluded from Git)
+*.mp4
+*.html
+*.pptx
+*.docx
+*.pdf
+Dataset/
+Dataset.xlsx
+Merged_Bond_Information_with_Estimated_Duration.xlsx
+Treasury Futures_Data.xlsx
+Data Exploration & Optimization.ipynb
+Yield_Coupon_Duration_PCA_Huber.ipynb
+
+# Large regenerable CSV cache (>15MB; Dataset_clean.xlsx is tracked)
+fixed_code/dataset_clean.csv
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
